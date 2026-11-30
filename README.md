@@ -42,6 +42,7 @@ I am looking for a full-time role from March 2027, in the Hannover area or remot
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,windows,bash,powershell,latex&theme=dark" height="44" alt="Docker, Git, GitHub Actions, Linux, Windows, Bash, PowerShell, LaTeX">
 </p>
+
 | | |
 |:--|:--|
 | **Languages** | Python, Java, C, C++, TypeScript, JavaScript, SQL, HTML, CSS |
