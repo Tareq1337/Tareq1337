@@ -1,31 +1,48 @@
-# Mohamed Tarek Dawalibi
+<h1 align="center">Mohamed Tarek Dawalibi</h1>
 
-Computer scientist (B.Sc.) and M.Sc. student at Hochschule Bielefeld (HSBI), Campus Minden.
-I build and evaluate AI applications, mainly retrieval-augmented generation (RAG) and computer vision.
-Since 2022 I have also worked in IT operations at the university's data processing centre.
+<p align="center">
+  Computer science, M.Sc. student at Hochschule Bielefeld (HSBI), Campus Minden.<br>
+  Retrieval systems, LLM applications, computer vision.
+</p>
 
-Open to full-time roles from March 2027, Hannover area or remote.
+<p align="center">
+  <a href="#work">Work</a> ·
+  <a href="#tools">Tools</a> ·
+  <a href="#background">Background</a>
+</p>
 
-## Projects
+---
 
-**Syrian Law RAG** - bachelor thesis, 2026, grade 1.1 (private repository)  
-Question answering over Arabic-language Syrian legal texts. Every answer cites the article it is based on.
-- Document processing with PyMuPDF and PaddleOCR, an Arabic text normalizer, article-level chunking
-- Qdrant, dense, BM25 and hybrid retrieval compared, hybrid retrieval with reciprocal rank fusion in the final setup
-- Evaluated on 170 Arabic questions across four laws, reviewed by eight Syrian legal professionals
-- FastAPI, Docker, pytest, GitHub Actions for CI, security and RAG quality
+### About
 
-**[Hunderassen-ViT](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit)** - M.Sc. project, 2026/27, team of two, in progress  
-Linear probing, LoRA and full fine-tuning of a ViT-B/16 compared with ResNet-50 and ConvNeXt-T on 25 dog breeds. PyTorch.
+I finished my B.Sc. in 2026 with a thesis on question answering over Syrian legal texts in Arabic: OCR for scanned Arabic PDFs, chunking by legal article, hybrid retrieval, and an evaluation reviewed by legal professionals.
 
-**Fruit and vegetable classification** - course project, 2025  
-A CNN built from scratch, transfer learning with DenseNet-121 and ResNet-50, knowledge distillation into a small student model.
+Alongside my studies I have worked in IT operations at the university's data processing centre since 2022.
 
-## Background
+I am looking for a full-time role from March 2027, in the Hannover area or remote.
+
+### Work
+
+| Project | What it is | Stack |
+|:--|:--|:--|
+| **Syrian Law RAG**<br><sub>Bachelor thesis, 2026, grade 1.1, private</sub> | Question answering over Arabic legal texts. Every answer cites its article. Evaluated on 170 questions, reviewed by eight Syrian legal professionals. | Python, FastAPI, Qdrant, PaddleOCR, Docker |
+| **[Hunderassen-ViT](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit)**<br><sub>M.Sc. project, team of two, in progress</sub> | Linear probing, LoRA and full fine-tuning of a ViT-B/16 against ResNet-50 and ConvNeXt-T on 25 dog breeds. | Python, PyTorch |
+| **Fruit and vegetable classification**<br><sub>Course project, 2025</sub> | A CNN from scratch, transfer learning, and distillation into a small student model. | Python, TensorFlow |
+| **[Dungeon](https://github.com/Dungeon-CampusMinden/Dungeon)**<br><sub>Internship, 2025</sub> | Bug fixes and refactoring in a Java framework for teaching programming, contributed through pull requests. | Java, Gradle |
+
+### Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,cpp,ts,pytorch,tensorflow,opencv,fastapi&theme=dark" height="44" alt="Python, Java, C++, TypeScript, PyTorch, TensorFlow, OpenCV, FastAPI">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,windows,bash,powershell,latex&theme=dark" height="44" alt="Docker, Git, GitHub Actions, Linux, Windows, Bash, PowerShell, LaTeX">
+</p>
+
+### Background
+
 - M.Sc. Computer Science, Hochschule Bielefeld, since 2026
 - B.Sc. Computer Science, Hochschule Bielefeld, 2026
-- Student assistant in IT operations, data processing centre (DVZ) of Hochschule Bielefeld
+- Student assistant in IT operations, data processing centre (DVZ), Hochschule Bielefeld
 - ViSiB Award 2025 for social engagement
-
-## Languages
-Arabic (native), German (C1), English (B1)
+- Arabic (native), German (C1), English (B1)
