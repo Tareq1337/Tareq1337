@@ -43,12 +43,12 @@ I am looking for a full-time role from March 2027, in the Hannover area or remot
   <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,windows,bash,powershell,latex&theme=dark" height="44" alt="Docker, Git, GitHub Actions, Linux, Windows, Bash, PowerShell, LaTeX">
 </p>
 
-| | |
-|:--|:--|
-| **Languages** | Python, Java, C, C++, TypeScript, JavaScript, SQL, HTML, CSS |
-| **AI and data** | PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, SHAP, OpenCV, pandas, NumPy, Qdrant, OpenAI API |
-| **Development** | FastAPI, Spring Boot, React, REST APIs, PostgreSQL, pytest, Git |
-| **Operations** | Docker, GitHub Actions, Linux, Windows, macOS, PowerShell, Bash |
+<table>
+  <tr><td><b>Languages</b></td><td>Python, Java, C, C++, TypeScript, JavaScript, SQL, HTML, CSS</td></tr>
+  <tr><td><b>AI and data</b></td><td>PyTorch, TensorFlow, Keras, scikit-learn, XGBoost, SHAP, OpenCV, pandas, NumPy, Qdrant, OpenAI API</td></tr>
+  <tr><td><b>Development</b></td><td>FastAPI, Spring Boot, React, REST APIs, PostgreSQL, pytest, Git</td></tr>
+  <tr><td><b>Operations</b></td><td>Docker, GitHub Actions, Linux, Windows, macOS, PowerShell, Bash</td></tr>
+</table>
 
 ### Background
 
