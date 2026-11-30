@@ -33,7 +33,10 @@ I am looking for a full-time role from March 2027, in the Hannover area or remot
 ### Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,ts,pytorch,tensorflow,opencv,fastapi&theme=dark" height="44" alt="Python, Java, C++, TypeScript, PyTorch, TensorFlow, OpenCV, FastAPI">
+  <img src="https://skillicons.dev/icons?i=py,java,c,cpp,ts,js,html,css&theme=dark" height="44" alt="Python, Java, C, C++, TypeScript, JavaScript, HTML, CSS">
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn,fastapi,spring,react,postgres&theme=dark" height="44" alt="PyTorch, TensorFlow, OpenCV, scikit-learn, FastAPI, Spring, React, PostgreSQL">
 </p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux,windows,bash,powershell,latex&theme=dark" height="44" alt="Docker, Git, GitHub Actions, Linux, Windows, Bash, PowerShell, LaTeX">
