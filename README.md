@@ -8,17 +8,17 @@ Open to full-time roles from March 2027, Hannover area or remote.
 
 ## Projects
 
-**Syrian Law RAG** - bachelor thesis, 2026, grade 1.1 (private repository)
+**Syrian Law RAG** - bachelor thesis, 2026, grade 1.1 (private repository)  
 Question answering over Arabic-language Syrian legal texts. Every answer cites the article it is based on.
 - Document processing with PyMuPDF and PaddleOCR, an Arabic text normalizer, article-level chunking
 - Qdrant, dense, BM25 and hybrid retrieval compared, hybrid retrieval with reciprocal rank fusion in the final setup
 - Evaluated on 170 Arabic questions across four laws, reviewed by eight Syrian legal professionals
 - FastAPI, Docker, pytest, GitHub Actions for CI, security and RAG quality
 
-**[Hunderassen-ViT](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit)** - M.Sc. project, 2026/27, team of two, in progress
+**[Hunderassen-ViT](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit)** - M.Sc. project, 2026/27, team of two, in progress  
 Linear probing, LoRA and full fine-tuning of a ViT-B/16 compared with ResNet-50 and ConvNeXt-T on 25 dog breeds. PyTorch.
 
-**Fruit and vegetable classification** - course project, 2025
+**Fruit and vegetable classification** - course project, 2025  
 A CNN built from scratch, transfer learning with DenseNet-121 and ResNet-50, knowledge distillation into a small student model.
 
 ## Background
