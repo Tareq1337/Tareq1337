@@ -19,7 +19,7 @@ I finished my B.Sc. in 2026 with a thesis on question answering over Syrian lega
 
 Alongside my studies I have worked in IT operations at the university's data processing centre since 2022.
 
-I am looking for a full-time role from March 2027, anywhere in Germany, remote or hybrid. I am based in Hannover.
+I am looking for a full-time role from March 2027, anywhere in Germany, remote or hybrid. I am based in Hannover. You can reach me on [LinkedIn](https://www.linkedin.com/in/mohamed-tarek-dawalibi-23ba1136b/).
 
 ### Work
 
