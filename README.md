@@ -25,7 +25,7 @@ I am looking for a full-time role from March 2027, in the Hannover area or remot
 
 | Project | What it is | Stack |
 |:--|:--|:--|
-| **Syrian Law RAG**<br><sub>Bachelor thesis, 2026, grade 1.1, private</sub> | Question answering over Arabic legal texts. Every answer cites its article. Evaluated on 170 questions, reviewed by eight Syrian legal professionals. | Python, FastAPI, Qdrant, PaddleOCR, Docker |
+| **Syrian Law RAG**<br><sub>Bachelor thesis, 2026, grade 1.1, private</sub> | To my knowledge the first documented and evaluated RAG system for Syrian legal texts. Question answering over Arabic legal texts. Every answer cites its article. Evaluated on 170 questions, reviewed by eight Syrian legal professionals. | Python, FastAPI, Qdrant, PaddleOCR, Docker |
 | **[Hunderassen-ViT](https://github.com/hsbi-dlcv-eskeif-dawalibi/hunderassen-vit)**<br><sub>M.Sc. project, team of two, in progress</sub> | Linear probing, LoRA and full fine-tuning of a ViT-B/16 against ResNet-50 and ConvNeXt-T on 25 dog breeds. | Python, PyTorch |
 | **Corrosion forecasting with explainable AI**<br><sub>M.Sc. course project, team of six, 2026</sub> | Data cleaning and validation for corrosion and water quality measurements. Gradient boosting models explained with SHAP. | Python, pandas, XGBoost, SHAP |
 | **Fruit and vegetable classification**<br><sub>Course project, 2025</sub> | A CNN from scratch, transfer learning, and distillation into a small student model. | Python, TensorFlow |
