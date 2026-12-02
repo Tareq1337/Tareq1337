@@ -19,7 +19,7 @@ I finished my B.Sc. in 2026 with a thesis on question answering over Syrian lega
 
 Alongside my studies I have worked in IT operations at the university's data processing centre since 2022.
 
-I am looking for a full-time role from March 2027, in the Hannover area or remote.
+I am looking for a full-time role from March 2027, anywhere in Germany, remote or hybrid. I am based in Hannover.
 
 ### Work
 
